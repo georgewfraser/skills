@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sync Worktree"
+  short_description: "Land a git worktree into its parent repo safely."
+  default_prompt: "Use this skill when a worktree commit needs to be rebased onto the parent repository and transferred cleanly."
